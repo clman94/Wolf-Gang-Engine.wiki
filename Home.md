@@ -54,11 +54,11 @@ Here is a starting point:
 Animations are all defined in the atlas of the texture (as seen above). An atlas entry becomes an animation when the attributes "frames" and "interval" are set. An animation frame begins at the current location in the entry and then it moves to the right for each frame. Simple.
 
 ## The scene
-A scene is comprised of an "xml" file and an "as" file. The xml file contains the settings of the scene. The "as" file ( *A*ngel*S*cript) contains the the script that will be executed.
+A scene is comprised of an "xml" file and an "as" file. The xml file contains the settings of the scene. The "as" file ( *A*ngel*S*cript) contains the script that will be executed.
 
 ## Setting up the scene
-First we need to specify its settings in the xml file. Here's a template to start:
-``` xml
+First, we must specify its settings in the xml file. Here's a template to start:
+```xml
 <scene name="Name of scene (this is used in saves)">
 
     <!-- The camera will try not to view outside this
@@ -292,7 +292,7 @@ set_anchor(guy, anchor::bottom); // The sprite will be placed above the
 ```
 ## Narrative
 
-All the following open the narrative box and display text but each with a different behavior. A lot of these are quite self explanatory.
+All the following open the narrative box and display text but each with a different behavior. A lot of these are quite self-explanatory.
 After you are done with the dialogue, remember to call ```narrative::hide()```. This unlocks the player and closes the box.
 
 ```c++
