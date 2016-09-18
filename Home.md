@@ -1,4 +1,4 @@
-# Wolf-Gang Engine (This document still is WIP)
+# Wolf-Gang Engine (This document is WIP)
 This document will describe most (if not all) thingys and things related the engine. Yay. I'll try to provide details and examples of usage as well. I hope it ain't too messy....
 
 ## The game
@@ -37,7 +37,7 @@ To add your image, copy it into the data folder; more preferably the textures fo
 FYI, all paths are relative to the engines EXE file. Ex. "data/textures/texture.png"
 
 ## Atlas
-Texture Atlases allow you to split up your textures into regions that can be rendered individually. Tiles in tilemaps, animations, and character/entity walkcycles are defined in these as well (which will be discussed later).
+Texture Atlases allow you to split up your textures into regions that can be rendered individually. Tiles in tilemaps, animations, and character/entity walk cycles are defined in these as well (which will be discussed later).
 Each atlas has its own file and these are bound to a texture in the game settings above (```<texturename path="" atlas=""/>```).
 Here is a starting point:
 ```xml
@@ -103,7 +103,7 @@ void helloworld()
 ```
 All you need to do is refer the path of this script in the ```<script>``` element in the scenes xml file and it will execute it.
 
-Yay, you now have a scene! This is the minimal you need for a working scene. I recommend placing both scene files in the "scenes" folder.
+Yay, you now have a scene! This is minimal you'll need for a working scene. I recommend placing both scene files in the "scenes" folder.
 
 ## The start
 As you may have noticed in the script above, there is a thingy before the function: ```[start]```
@@ -124,7 +124,7 @@ void alsodothing() // At the same time
 }
 ```
 
-This is especially useful when have a function handling some logic or something and then another function do magical effects. So there is a nice "seperation of concerns".
+This is especially useful when having a function handling some logic or something and then another function does magical effects. So there is a nice "separation of concerns" (I guess...).
 
 ## The triggers
 Triggers and buttons are defined kinda like the start thingy above but it only calls the function when a collision box has been activated by the player.
