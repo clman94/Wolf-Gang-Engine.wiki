@@ -1,4 +1,6 @@
 # Wolf-Gang Engine (This document is WIP)
+The Wolf-Gang Engine is a 2D, RPG-styled engine for creating extremely interactive scenes. The goal is to encourage expressiveness in storytelling and the flexibility to do what as you please. 
+
 This document will describe most (if not all) thingys and things related to the engine. Yay. I'll try to provide details and examples of usage as well. I hope it ain't too messy....
 
 ## The game
@@ -232,7 +234,7 @@ float distance = myvec.distance(origin);
 ```
 
 ## Entities
-The "entity" type is just a pointer to the entity that is stored inside the engine itself. So the entity will not be deleted when the object goes out of scope since the object does not _own_ the entity (Probably too convoluted but whatever).
+The "entity" type is just a pointer to the entity that is stored in the engine itself. So the entity will not be deleted when the object goes out of scope since the object does not _own_ the entity (Probably too convoluted but whatever).
 
 ```C++
 // Heres an illistration
@@ -245,7 +247,7 @@ set_position(guy2)       // modify the same entity.
 ```
 
 Entities come in 2 different flavors: 
-_plain 'ol entities_ (pretty much just a sprite trying to look pretty) and _characters_ (pretty much just a sprite but more pretty).
+_plain'ol entities_ (pretty much just a sprite trying to look pretty) and _characters_ (pretty much just a sprite but more pretty).
 
 ###### Creation
 ---
@@ -337,3 +339,5 @@ else
 **Separate things into functions often.** I personally think a function name is more effective than a comment.
 
 **Naming/style consistency.** Don't get confused over what is what!
+
+**Small scenes!** Big scenes are _hard_ to maintain. Keep things simple.
