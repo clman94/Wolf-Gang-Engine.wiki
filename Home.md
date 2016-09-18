@@ -1,5 +1,5 @@
 # Wolf-Gang Engine (This document is WIP)
-The Wolf-Gang Engine is a 2D, RPG-styled engine for creating extremely interactive scenes. The goal is to encourage expressiveness in storytelling and the flexibility to do what as you please. 
+The Wolf-Gang Engine is a 2D, RPG-styled engine for creating extremely interactive scenes. The goal is to encourage expressiveness in storytelling and the flexibility to do things as you please. 
 
 This document will describe most (if not all) thingys and things related to the engine. Yay. I'll try to provide details and examples of usage as well. I hope it ain't too messy....
 
