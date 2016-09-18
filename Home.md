@@ -1,5 +1,5 @@
 # Wolf-Gang Engine (This document is WIP)
-This document will describe most (if not all) thingys and things related the engine. Yay. I'll try to provide details and examples of usage as well. I hope it ain't too messy....
+This document will describe most (if not all) thingys and things related to the engine. Yay. I'll try to provide details and examples of usage as well. I hope it ain't too messy....
 
 ## The game
 In order to use the game, you must setup the game. Settings that define most of the resources and various other things are placed in the xml file "game.xml".
