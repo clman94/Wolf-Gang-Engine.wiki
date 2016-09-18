@@ -101,7 +101,7 @@ void helloworld()
     narrative::hide();   // When done with the narrative, close it.
 }
 ```
-All you need to do is refer the path of this script in the "<script>" element in the scenes xml file and it will execute it.
+All you need to do is refer the path of this script in the ```<script>``` element in the scenes xml file and it will execute it.
 
 Yay, you now have a scene! This is the minimal you need for a working scene. I recommend placing both scene files in the "scenes" folder.
 
