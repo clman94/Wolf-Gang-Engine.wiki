@@ -214,7 +214,7 @@ myvec = vec(3, 1)*23;
 ```C++
 vec& rotate      (float degrees)
 vec& rotate      (float degrees, vec origin)
-float distance   ()
+float distance   ()         // Distance from (0, 0)
 float distance   (vec to)
 float manhattan  ()         // Pretty much a much much faster distance formula.
 float manhattan  (vec to)   // Use frequently where precise details are not needed.
