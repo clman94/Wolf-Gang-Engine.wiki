@@ -1,6 +1,6 @@
 # Collision Box Editor
 ## Controls
-| **Control** | *Description*                           |
+| **Control** | **Description**                         |
 |-------------|-----------------------------------------|
 | Left-Click  | Add/Select wall (Drag to size new wall) |
 | Right-Click | Remove wall                             |
