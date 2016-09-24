@@ -3,8 +3,8 @@
 
 | **Control**                | **Description**                     |
 |----------------------------|-------------------------------------|
-| Left Click                 | Add tile                            |
-| Right Click                | Remove tile                         |
+| Left-Click                 | Add tile                            |
+| Right-Click                | Remove tile                         |
 | Ctrl + 1                   | Open tilemap Editor                 |
 | Period(.) aka (>)          | Next tile                           |
 | Comma(,) aka (<)           | Previous tile                       |
