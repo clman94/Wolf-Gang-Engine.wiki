@@ -1,20 +1,13 @@
 # Tilemap Editor
 ## Controls
 
-Toggle tilemap editor: CTRL + M
-
-Save the new tilemap: Enter (Return)
-
-Next tile: . (>)
-
-Previous tile: , (<)
-
-Layer up: ' (")
-
-Layer down: / (?)
-
-Toggle layer highlight: Right Shift
-
-Rotate tile clockwise 90 degrees: ; (:)
-
-Rotate tile counter-clockwise 90 degrees: L
+| **Control**                | **Description**                     |
+|----------------------------|-------------------------------------|
+| Ctrl + 1                   | Open tilemap Editor                 |
+| Period(.) aka (>)          | Next tile                           |
+| Comma(,) aka (<)           | Previous tile                       |
+| Apostrophy(') aka quote(") | Layer up                            |
+| Slash(/) aka (?)           | Layer down                          |
+| Right-Shift                | Toggle highlight current layer      |
+| Semi-colon(;) aka (:)      | Rotate 90 degrees clockwise         |
+| L                          | Rotate 90 degrees counter-clockwise |
