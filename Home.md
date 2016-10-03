@@ -1,7 +1,9 @@
 # Wolf-Gang Engine (This document is WIP)
-The Wolf-Gang Engine is a 2D, RPG-styled engine for creating extremely interactive scenes. The goal is to encourage expressiveness in storytelling and the flexibility to do things as you please. 
+The Wolf-Gang Engine is a 2D, RPG-styled engine for creating extremely interactive scenes. The goal is to encourage expressiveness in storytelling and the flexibility to do things as you please.
 
-This document will describe most (if not all) thingys and things related to the engine. Yay. I'll try to provide details and examples of usage as well. I hope it ain't too messy....
+This flexibility also means that this engine will not be simple. You have to understand how the things work before it becomes easy.
+
+This document will describe most (if not all) thingys and things related to the engine. I'll try to provide details and examples of usage as well. I hope it ain't too messy....
 
 ## The game
 In order to use the game, you must setup the game. Settings that define most of the resources and various other things are placed in the xml file "game.xml".
@@ -94,7 +96,8 @@ First, we must specify its settings in the xml file. Here's a template to start:
 	</collisionboxes>
 </scene>
 ```
-Now for the script. Scripts got *alot* more to them but here is a basic starting point:
+Now for the script. Angelscript is the main scripting language in the Wolf-Gang engine.
+Scripts got *alot* more to them but here is a basic starting point:
 ``` C++
 [start]
 void helloworld()
