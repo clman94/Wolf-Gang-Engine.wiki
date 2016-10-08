@@ -268,6 +268,9 @@ entity player = get_player();
 
 ###### Manipulation
 ---
+If you have experience in OOP, you might have thought: "Why not make these functions methods of the entity object and take advantage of the oop already in angelscript?"
+
+You answer: I did this simply to be more readable and consistent. When reading over your code you first see the general operation(set/get/start/etc..) and then what data it's modifing(position/color/et...) then the entity that contains that data. So just by reading the left side of your code, you can get the basic idea of what it is doing. Thought I'd just clarify.
 
 ```c++
 vec  set_position     (entity, vec to)
