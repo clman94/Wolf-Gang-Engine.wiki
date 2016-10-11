@@ -301,7 +301,7 @@ set_anchor(guy, anchor::bottom); // The sprite will be placed above the
 ## Narrative
 
 All the following open the narrative box and display text but each with a different behavior. A lot of these are quite self-explanatory.
-After you are done with the dialogue, remember to call ```narrative::hide()```. This unlocks the player and closes the box.
+After you are done with the dialogue, remember to call ```narrative::end()```. This unlocks the player and closes the box.
 
 ```c++
 void say      (string message)
