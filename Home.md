@@ -5,6 +5,9 @@ This flexibility also means that this engine will not be simple. You have to und
 
 This document will describe most (if not all) thingys and things related to the engine. I'll try to provide details and examples of usage as well. I hope it ain't too messy....
 
+## Units
+With the current version, one unit in this engine is 32x32 pixels. Decimal numbers are allowed most of the time to offset.
+
 ## The game
 In order to use the game, you must setup the game. Settings that define most of the resources and various other things are placed in the xml file "game.xml".
 
