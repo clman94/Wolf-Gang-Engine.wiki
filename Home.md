@@ -10,7 +10,7 @@ This document will describe most (if not all) thingys and things related to the 
 With the current version, one unit in the engine is 32x32 pixels. Decimal numbers are allowed most of the time to offset.
 
 
-## The game
+## The Game
 In order to use the game, you must setup the game. Settings that define most of the resources and various other things are placed in the xml file "game.xml".
 
 In the file "data/game.xml":
@@ -115,7 +115,7 @@ All you need to do is refer the path of this script in the ```<script>``` elemen
 
 Yay, you now have a scene! This is minimal you'll need for a working scene. I recommend placing both scene files in the "scenes" folder.
 
-## The start
+## The Start
 As you may have noticed in the script above, there is a thingy before the function: ```[start]```
 
 This tells the engine that this function should start when the scene starts.
@@ -168,7 +168,7 @@ void trigger_thing(vec pPosition)
 ```
 
 ## The infinite loop
-Yes. You can use them. If fact, use them all the time. Don't feel guilty if you do. Just remember to add ```yield()``` at the end of the loop. This gives control back to the engine and it will return on the next frame. If you don't do this, you will be stuck in a nightmare inducing dilemma.
+Yes. You can use them. If fact, use them all the time. Don't feel guilty if you do. Just remember to add ```yield()``` at the end of the loop. This gives control back to the engine and it will return in the next frame. If you don't do this, you will be stuck in a nightmare-inducing dilemma.
 
 ```C++
 while (true)
@@ -179,7 +179,7 @@ while (true)
 ```
 
 ## Flags
-Flags should be used for *everything*. They allow you to change the flow of the game by choices the player has made or keep track of events as they happen. All flags are are saved in the save file.
+Flags should be used for *everything*. They allow you to change the flow of the game by choices the player has made or keep track of events as they happen. All flags are saved in the save file.
 
 ```C++
 // Pretty self explanitory...
@@ -191,7 +191,7 @@ bool has_flag   (string name)
 // Very useful when you only want a function to execute "once". Use often.
 void once_flag  (string name) // Just keyboard smash the name or something
 ```
-The engine is optimised for containing lots of flags, so flag away~
+The engine is optimized for containing lots of flags, so flag away~
 
 ## Vectors
 The engine registers a type called "vec" which describes a position with x and y dimensions. This type features basic vector math for _fun_ stuff. You can create a temporary vector for function parameters or equations: `vec(x, y)`.
