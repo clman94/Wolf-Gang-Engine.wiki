@@ -351,4 +351,4 @@ else
 
 **Naming/style consistency.** Don't get confused over what is what!
 
-**Small scenes!** Big scenes are _hard_ to maintain. Keep things simple.
+**Small scenes!** Big scenes are _hard_ to maintain. Keep things simple. Best idea is to allocate one scene per room.
