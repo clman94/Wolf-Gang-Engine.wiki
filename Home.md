@@ -27,9 +27,8 @@ In the file "data/game.xml":
 		</expressions>
 	</narrative>
 	
-	<textures>
-	    <!-- <texturename path="" atlas=""/> -->
-	</textures>
+	<!-- Path to texture file -->
+	<textures path="data/textures"/>
 	
 	<sounds>
 	    <!-- <nameofsound path=""/> -->
@@ -39,15 +38,15 @@ In the file "data/game.xml":
 
 
 ## Textures
-Textures are _fun_. I highly recommend PNG format. Wait, no... **I require it**. The PNG format uses lossless compression meaning your image is _not downgraded or decreased in quality_. It's under the zlib license which means you can use your game anyway you want _without any legal issues._
+Textures are the basis of most (pretty much all) graphics in this engine. I highly recommend PNG format. Wait, no... **I require it**. The PNG format uses lossless compression meaning your image is _not downgraded or decreased in quality_. It's under the zlib license which means you can use your game any way you want without any royalties or whatnot.
 
-To add your image, copy it into the data folder; more preferably the textures folder. Next just, add the entry into the game settings file: ```<texturename path="" atlas=""/>```
+The engine checks for png files in the ```data/textures``` folder and associates an xml file _of the same name in the same directory_ to it to use as the atlas. For example; if you have texture ```data/textures/foo.png```, its atlas would be at ```data/textures/foo.xml```.
 
-FYI, all paths are relative to the engines EXE file. Ex. "data/textures/texture.png"
+**NOTE**: Every texture will need a unique name even if they are in separate subdirectories.
 
 ## Atlas
 Texture Atlases allow you to split up your textures into regions that can be rendered individually. Tiles in tilemaps, animations, and character/entity walk cycles are defined in these as well (which will be discussed later).
-Each atlas has its own file and these are bound to a texture in the game settings above (```<texturename path="" atlas=""/>```).
+Each atlas has its own file and these are bound to a texture with the same name.
 Here is a starting point:
 ```xml
 <atlas>
@@ -60,10 +59,16 @@ Here is a starting point:
 ```
 
 ## Animations
-Animations are all defined in the atlas of the texture (as seen above). An atlas entry becomes an animation when the attributes "frames" and "interval" are set. An animation frame begins at the current location in the entry and then it moves to the right for each frame. Simple.
+Animations are all defined in the atlas of the texture (as seen above). An atlas entry becomes an animation when the attributes "frames" and "interval" are set. An animation frame begins at the current location in the entry and then it moves to the right for each frame. Simple. _Hopefully._
+```xml
+<!-- Is animation -->
+<nameofregion x="" y="" w="" h="" frames="" interval=""/>
 
+<!-- Is not animation -->
+<nameofregion x="" y="" w="" h=""/>
+```
 ## The scene
-A scene is comprised of an "xml" file and an "as" file. The xml file contains the settings of the scene. The "as" file ( *A*ngel*S*cript) contains the script that will be executed.
+A scene is comprised of an "xml" file and an "as" file. The xml file contains the settings of the scene. The "as" file ( *A*ngel*S*cript) contains the script that will be executed. If you thought that was actionscript, you thought wrong.
 
 ## Setting up the scene
 First, we must specify its settings in the xml file. Here's a template to start:
