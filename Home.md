@@ -130,7 +130,7 @@ Scripts got *alot* more to them but here is a basic starting point:
 void helloworld()
 {
     say("Hello World!"); // Say thing
-    narrative::hide();   // When done with the narrative, close it.
+    narrative::end();   // When done with the narrative, close it.
 }
 ```
 All you need to do is refer the path of this script in the ```<script>``` element in the scenes xml file and it will execute it.
