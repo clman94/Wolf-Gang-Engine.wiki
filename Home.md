@@ -2,9 +2,9 @@
 ###### (This document is WIP)
 The Wolf-Gang Engine is a 2D, RPG-styled engine for creating extremely interactive scenes. The goal is to encourage expressiveness in storytelling and the flexibility to do things as you please.
 
-This flexibility also means that this engine will not be simple. You have to understand how the things work before it becomes easy.
+This flexibility also means that this engine will not be simple. It is primarily designed for those with a good grasp on programming so it may not be suitable for beginners.
 
-This document will describe most (if not all) thingys and things related to the engine. I'll try to provide details and examples of usage as well. I hope it ain't too messy....
+This document will describe most (if not all) thingys and things related to the engine. I'll try to provide details and examples of usage as well. Hopefully; it ain't too messy....
 
 ## Basic Concepts
 ###Units
@@ -45,7 +45,7 @@ The engine checks for png files in the ```data/textures``` folder and associates
 
 **NOTE**: Every texture will need a unique name even if they are in separate subdirectories.
 
-## Atlas
+### Atlas
 Texture Atlases allow you to split up your textures into regions that can be rendered individually. Tiles in tilemaps, animations, and character/entity walk cycles are defined in these as well (which will be discussed later).
 Each atlas has its own file and these are bound to a texture with the same name.
 Here is a starting point:
@@ -59,7 +59,7 @@ Here is a starting point:
 </atlas>
 ```
 
-## Animations
+### Animations
 Animations are all defined in the atlas of the texture (as seen above). An atlas entry becomes an animation when the attributes "frames" and "interval" are set. An animation frame begins at the current location in the entry and then it moves to the right for each frame. Simple. _Hopefully._
 ```xml
 <!-- Is animation -->
@@ -68,6 +68,24 @@ Animations are all defined in the atlas of the texture (as seen above). An atlas
 <!-- Is not animation -->
 <nameofregion x="" y="" w="" h=""/>
 ```
+
+### Character walk-cycles
+Walk-cycles, for character entities, are defined entirely in the atlas through the name of the atlas entry. In the name you start with the name of the walk cycle you want, add a colon (':'), and then end with the name of the direction.
+
+```xml
+<!-- Basic format -->
+<walkcycle:direction x="" y="" w="" h=""/>
+
+<!-- Example Walk-cycle -->
+<mywalkcycle:default x="" y="" w="" h=""/>  <!-- The default entry when no direction is set -->
+<mywalkcycle:left    x="" y="" w="" h=""/>
+<mywalkcycle:right   x="" y="" w="" h=""/>
+<mywalkcycle:up      x="" y="" w="" h=""/>
+<mywalkcycle:down    x="" y="" w="" h=""/>
+```
+
+All character entities default at the "default" walk-cycle (More specifically: Entry named "default:default") when they are created.
+
 ## The scene
 A scene is comprised of an "xml" file and an "as" file. The xml file contains the settings of the scene. The "as" file ( *A*ngel*S*cript) contains the script that will be executed. If you thought that was actionscript, you thought wrong.
 
