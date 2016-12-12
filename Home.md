@@ -204,7 +204,7 @@ while (true)
 You can find documentation of script functions and their usage [here](https://clman94.github.io/WGE-Documentation/index.html).
 
 ## Some tips
-**CTRL + R restarts the scene.** It is a little buggy at times but it is very useful when you are writing scene scripts.
+**CTRL + R restarts the scene.** Useful when making modifications to a scene and you want to see the results instantly.
 
 **CTRL + E opens the editor display.** This gives you a convenient tool that displays the current tile your mouse is located at so you can visually pinpoint the location to position things at.
 
