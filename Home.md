@@ -17,8 +17,8 @@ In order to use the game, you must setup the game. Settings that define most of 
 In the file "data/game.xml":
 ```xml
 <game>
-	<scene  path="data/scenes/scene1.xml"/>
-	<player texture="somedude1"/>
+	<scene  path="scene1"/>
+	<player texture="playertexture"/>
 	
 	<narrative>
 		<box  texture="textureofbox" atlas="atlasname"/>
@@ -31,9 +31,7 @@ In the file "data/game.xml":
 	<!-- Path to texture file -->
 	<textures path="data/textures"/>
 	
-	<sounds>
-	    <!-- <nameofsound path=""/> -->
-	</sounds>
+	<sounds path="data/sounds"/>
 </game>
 ```
 
@@ -52,10 +50,8 @@ Here is a starting point:
 ```xml
 <atlas>
     <!-- <nameofregion x="" y="" w="" h=""/> -->
-    <!-- <cyclename:nameofregion x="" y="" w="" h=""/> -->
     
     <!-- <nameofregion x="" y="" w="" h="" frames="" interval=""/> -->
-    <!-- <cyclename:nameofregion x="" y="" w="" h="" frames="" interval=""/> -->
 </atlas>
 ```
 
@@ -71,6 +67,8 @@ Animations are all defined in the atlas of the texture (as seen above). An atlas
 
 ### Character walk-cycles
 Walk-cycles, for character entities, are defined entirely in the atlas through the name of the atlas entry. In the name you start with the name of the walk cycle you want, add a colon (':'), and then end with the name of the direction.
+
+Just like every other atlas entry, walk cycles can be animated by adding the "frames" and "interval" attributes.
 
 ```xml
 <!-- Basic format -->
